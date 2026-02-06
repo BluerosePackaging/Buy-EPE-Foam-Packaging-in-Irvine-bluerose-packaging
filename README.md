@@ -132,5 +132,5 @@ Yes. We provide local service and supply throughout Irvine.
 
 ## Get Started with EPE Foam Packaging
 
-If your business needs reliable protective cushioning, bluerose packaging is ready to support your operations. From **buying EPE foam packaging** to sourcing **wholesale EPE foam sheets** and [**custom EPE foam protective packaging in Irvine**](https://www.bluerosepackaging.com/location/tustin/buy-wholesale-epe-foam-packaging-near-me-in-tustin/), we deliver solutions built for protection, efficiency, and bulk performance.
+If your business needs reliable protective cushioning, bluerose packaging is ready to support your operations. From **buying EPE foam packaging** to sourcing **wholesale EPE foam sheets** and [**custom EPE foam protective packaging in Irvine**](https://www.bluerosepackaging.com/location/irvine/buy-wholesale-epe-foam-packaging-near-me-in-irvine/), we deliver solutions built for protection, efficiency, and bulk performance.
 
